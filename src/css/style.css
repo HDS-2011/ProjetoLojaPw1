@@ -1,0 +1,61 @@
+/* DEFININDO AS VARIÁVEIS GLOBAIS */
+:root{
+    --color-primary: blue;
+    --bg-dark: #141414;
+    --bg-carr:#555;
+    --text-color:#fff;
+    --bg-rgba:rgba(0,0,0,0.8);
+    --btn-color:#00ff88;
+}
+
+/* RESET BÁSICO */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: var(--bg-dark);
+    color: var(--text-color);
+}
+
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 5%;
+    background-color: var(--bg-rgba);
+}
+
+.loja {
+    font-size: 1.5rem;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.loja span {
+    color: var(--btn-color);
+    padding: 10px;
+}
+
+nav ul {
+    display: flex;
+    list-style: none;
+}
+
+nav ul li {
+    padding: 0 15px;
+}
+
+nav ul li a {
+    color: var(--text-color);
+    text-decoration: none;
+}
+
+nav ul li a:hover {
+    color: var(--btn-color);
+    text-decoration: underline;
+    text-transform: uppercase;
+
+}
