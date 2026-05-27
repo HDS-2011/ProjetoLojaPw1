@@ -3,16 +3,17 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <!-- CSS EXTERNO -->
+    <link rel="icon" href="src/assets/batman_logo.png" type="Image/png">
     <link rel="stylesheet" href="src/css/style.css">
     <title>Projeto Loja</title>
 </head>
 <body>
     <header>
-        <p class="loja">Loja<span>Game</span></p>
+        <img id="Logo" src="src/assets/batman_logo.png" alt="Logo" >
+
         <nav>
             <ul>
-                <li><a href="#">Home</a></li>
+                <li><a href="index.html">Home</a></li>
                 <li><a href="#">Produtos</a></li>
                 <li><a href="#">Contatos</a></li>
             </ul>
@@ -22,8 +23,53 @@
         </div>
     </header>
     
-    <main>
+    <main id="container">
+        <h2>Produtos em Destaques</h2>
+        <section class="card">
+            <div class="card-bat">
+                <img src="./src/assets/brinquedo_batman.webp" alt="Prdouto1">
+                <article class="card-content">
+                    <h3>Brinquedo do Batman</h3>
+                    <p class="preco">R$ 59,99</p>
+                    <button class="btn-comprar">Comprar</button>
+                    
+                </article>
 
+            </div>
+            <div class="card-bat">
+                <img src="./src/assets/hq_batman.webp" alt="Prdouto1">
+                <article class="card-content">
+                    <h3>HQ do Batman</h3>
+                    <p class="preco">R$ 30,00</p>
+                    <button class="btn-comprar">Comprar</button>
+                    
+                </article>
+
+            </div>
+            <div class="card-bat">
+                <img src="./src/assets/traje_batman.webp" alt="Prdouto1">
+                <article class="card-content">
+                    <h3>Traje do Batman</h3>
+                    <p class="preco">R$ 10.000,00</p>
+                    <button class="btn-comprar">Comprar</button>
+                    
+                </article>
+
+            </div>
+            <div class="card-bat">
+                <img src="./src/assets/batmovel2.webp" alt="Prdouto1">
+                <article class="card-content">
+                    <h3>Batmóvel</h3>
+                    <p class="preco">R$ 10.000.00,00</p>
+                    <button class="btn-comprar">Comprar</button>
+                    
+                </article>
+
+            </div>
+        </section>
     </main>
+    <footer>
+        <p>&copy;-2026 Direitos Reservados</p>
+    </footer>
 </body>
 </html>
